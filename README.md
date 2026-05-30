@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Divya Ediga 👋
 
-<!--
-**ediga-divya/ediga-divya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer focused on AI-powered applications, backend systems, and scalable data engineering workflows.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* SQL
+* AWS
+* Streamlit
+* ETL Pipelines
+* Machine Learning
+* REST APIs
+* Data Engineering
+
+## Featured Project
+
+### AI Resume Analyzer
+
+Built a Python and Streamlit-based application that analyzes resumes for ATS keyword alignment and role-based technical skill matching.
+
+### Interests
+
+* AI Infrastructure
+* Backend Engineering
+* Data Systems
+* Machine Learning Applications
+* Cloud Technologies
+
+## Connect With Me
+
+* LinkedIn: linkedin.com/in/divya-ediga
